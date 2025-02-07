@@ -11,13 +11,13 @@ const AdvanceSearch = () => {
   const [startDate, setStartDate] = useState(new Date());
   const [endDate, setEndDate] = useState(new Date());
 
-  const selectedLocation =(value)=>{
-    console.log("Location", value)
-  }
+  const selectedLocation = (value) => {
+    console.log("Location", value);
+  };
 
-  const selectedGuest =(value)=>{
-    console.log("Guest ", value)
-  }
+  const selectedGuest = (value) => {
+    console.log("Guest ", value);
+  };
 
   return (
     <>
@@ -48,7 +48,6 @@ const AdvanceSearch = () => {
                     selectsStart
                     startDate={startDate}
                     endDate={endDate}
-                   
                     dateFormat="dd, MMMM, yyyy"
                   />
                 </div>
@@ -75,10 +74,9 @@ const AdvanceSearch = () => {
                   />
                 </div>
                 <div className="item-search bd-none">
-                    <Button className="primaryBtn flex-even d-flex justify-content-center">
-                    <i className="bi bi-search me-2"></i> Search 
-                    </Button>
-
+                  <Button className="primaryBtn flex-even d-flex justify-content-center">
+                    <i className="bi bi-search me-2"></i> Search
+                  </Button>
                 </div>
               </div>
             </Col>

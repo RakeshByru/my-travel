@@ -1,7 +1,7 @@
 import React from "react";
+import "../Cards/card.css";
 import { Card, Stack } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
-import "../Cards/card.css";
 
 const PopularCard = ({ val }) => {
   return (

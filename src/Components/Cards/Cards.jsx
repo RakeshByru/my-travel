@@ -1,7 +1,7 @@
 import React from "react";
 import { Card } from "react-bootstrap";
-import { NavLink } from "react-router-dom";
 import "../Cards/card.css";
+import { NavLink } from "react-router-dom";
 
 const Cards = ({ destination }) => {
   return (

@@ -1,6 +1,6 @@
 .primaryBtn {
   background: var(--primaryClr);
-  padding: 6px 12px;
+  padding: 8px 15px;
   font-size: var(--bodyText);
   color: var(--white);
   text-align: center;

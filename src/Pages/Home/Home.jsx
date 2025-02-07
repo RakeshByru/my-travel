@@ -1,7 +1,7 @@
 import React from "react";
-import Banner from "../Components/Banner/Banner";
-import AdvanceSearch from "../Components/AdvanceSearch/AdvanceSearch";
-import Features from "../Components/Features/Features";
+import Banner from "../../Components/Banner/Banner";
+import AdvanceSearch from "../../Components/AdvanceSearch/AdvanceSearch";
+import Features from "../../Components/Features/Features";
 import { Container, Row, Col } from "react-bootstrap";
 
 import Slider from "react-slick";
@@ -9,10 +9,10 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "./home.css";
 
-import Gallery from "../Components/Gallery/Gallery";
-import PopularCard from "../Components/Cards/PopularCard";
-import Cards from "../Components/Cards/Cards";
-import { destinationsData, popularsData } from "../Uitils/data";
+import Gallery from "../../Components/Gallery/Gallery";
+import PopularCard from "../../Components/Cards/PopularCard";
+import Cards from "../../Components/Cards/Cards";
+import { destinationsData, popularsData } from "../../Uitils/data";
 
 const Home = () => {
   var settings = {
@@ -121,18 +121,19 @@ const Home = () => {
             <Col md="8">
               <h5 className="title">CALL TO ACTION</h5>
               <h2 className="heading">
-                READY FOR UNFORGATABLE TRAVEL. REMEMBER US!
+              "TAKE ONLY MEMORIES, LEAVE ONLY FOOTPRINTS!"
               </h2>
               <p className="text">
-                Lorem Ipsum is simply dummy text of the printing and typesetting
-                industry. Lorem Ipsum has been the industry's standard dummy
-                text ever since the 1500s,
+                It seems you're eager to embark on an unforgettable journey! If
+                you're seeking inspiration for remarkable travel experiences,
+                the Unforgettable Travel Company has curated a list of top
+                experiences worldwide.
               </p>
             </Col>
             <Col md="4" className="text-center mt-3 mt-md-0">
               <a
-                href="tel:6398312365"
-                className="secondary_btn bounce"
+                href="tel:7674973621"
+                className="secondary_btn bounce btn-danger"
                 rel="no"
               >
                 Contact Us !

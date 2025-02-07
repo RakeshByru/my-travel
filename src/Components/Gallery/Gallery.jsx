@@ -47,10 +47,6 @@ const Gallery = () => {
     mode: "dark",
     enableZoom: false,
   };
-  return (
-    <>
-      <Lightroom images={images} settings={settings} />
-    </>
-  );
+  return <Lightroom images={images} settings={settings} />;
 };
 export default Gallery;

@@ -230,12 +230,12 @@ export const tourDetails = {
     {
       title: `<span class="me-1 fw-bold">Day 5:</span>  Travel to Koh Phangan `,
       des: ` Like on all of our trips, we can collect you from the airport when you land and take you directly to your hotel. The first Day is just a check-in Day so you have this freedom to explore the city and get settled in.
-        `,
+      `,
     },
     {
       title: `<span class="me-1 fw-bold">Day 6:</span> Morning Chill & Muay Thai Lesson `,
       des: `Like on all of our trips, we can collect you from the airport when you land and take you directly to your hotel. The first Day is just a check-in Day so you have this freedom to explore the city and get settled in.
-        `,
+      `,
     },
   ],
 

@@ -35,13 +35,13 @@ const Footer = () => {
               <h4 className="mt-lg-0 mt-sm-3">Company </h4>
               <ListGroup variant="flush">
                 <ListGroup.Item>
-                  <NavLink to="/">About Us</NavLink>
+                  <NavLink to="/about-us">About Us</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/">News</NavLink>
+                  <NavLink to="/">Freelancer</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/">Faq</NavLink>
+                  <NavLink to="/booking">LinkedIn</NavLink>
                 </ListGroup.Item>
               </ListGroup>
             </Col>
@@ -49,7 +49,7 @@ const Footer = () => {
               <h4 className="mt-lg-0 mt-sm-3">Explore </h4>
               <ListGroup variant="flush">
                 <ListGroup.Item>
-                  <NavLink to="/"> Faq</NavLink>
+                  <NavLink to="/">Cultures</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
                   <NavLink to="/">Tour Listings</NavLink>
@@ -66,10 +66,10 @@ const Footer = () => {
                   <NavLink to="/"> Home</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/">About Us </NavLink>
+                  <NavLink to="/about-us">About Us </NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/"> Contact Us </NavLink>
+                  <NavLink to="/contact-us"> Contact Us </NavLink>
                 </ListGroup.Item>
               </ListGroup>
             </Col>
@@ -106,9 +106,9 @@ const Footer = () => {
           </Row>
           <Row className="py-2 bdr mt-3">
             <Col className="col copyright">
-              <p className="text-center text-primary">
+              <p className="text-center text-secondary fw-bolder">
                 {" "}
-                Designed &nbsp; by &nbsp; @Rakesh
+                Designed &nbsp; By &nbsp; @RAKESH
               </p>
             </Col>
           </Row>

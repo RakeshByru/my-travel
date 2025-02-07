@@ -58,25 +58,27 @@ const Features = () => {
       },
     ],
   };
+
   const featureList = [
     {
       id: 0,
       image: feature1,
       title: "Discover the possibilities",
-      des: "With nearly half a million attraction , hotels & more , you're join sure to find joy.",
+      des: "With nearly half a million attractions, hotels & more, you're sure to find joy.",
     },
     {
       id: 1,
       image: feature2,
       title: "Enjoy deals & delights",
-      des: "Quality activities , Great prices, plus earn credits to save more.",
+      des: "Quality activities. Great prices. Plus, earn credits to save more.",
     },
     {
       id: 2,
       image: feature3,
       title: "Exploring made easyt",
-      des: "Book last Minute, skip lines & get free cancellation for easier exploring .",
+      des: "Book last minute, skip lines &amp; get free cancellation for easier exploring.",
     },
+
     {
       id: 3,
       image: feature4,
@@ -84,6 +86,7 @@ const Features = () => {
       des: "Read reviews & get reliable customer support. We're with you at every step.",
     },
   ];
+
   return (
     <>
       <section className="feature-section">
