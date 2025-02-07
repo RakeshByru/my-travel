@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Dropdown, Form } from "react-bootstrap";
-import "../CustomDropdown/customdropdown.css";
+import "../CustomDropdown/customDropdown.css";
 
 const CustomDropdown = ({ label, options, onSelect }) => {
   const [value, setValue] = useState("");
