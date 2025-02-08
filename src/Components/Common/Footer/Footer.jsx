@@ -38,10 +38,10 @@ const Footer = () => {
                   <NavLink to="/about-us">About Us</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/">Freelancer</NavLink>
+                  <NavLink to="/travel-app">Freelancer</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/booking">LinkedIn</NavLink>
+                  <NavLink to="/travel-app">LinkedIn</NavLink>
                 </ListGroup.Item>
               </ListGroup>
             </Col>
@@ -49,13 +49,13 @@ const Footer = () => {
               <h4 className="mt-lg-0 mt-sm-3">Explore </h4>
               <ListGroup variant="flush">
                 <ListGroup.Item>
-                  <NavLink to="/">Cultures</NavLink>
+                  <NavLink to="/travel-app">Cultures</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/">Tour Listings</NavLink>
+                  <NavLink to="/travel-app">Tour Listings</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
-                  <NavLink to="/"> Destination</NavLink>
+                  <NavLink to="/travel-app"> Destination</NavLink>
                 </ListGroup.Item>
               </ListGroup>
             </Col>
@@ -63,7 +63,7 @@ const Footer = () => {
               <h4 className="mt-lg-0 mt-sm-3">Quick Link </h4>
               <ListGroup variant="flush">
                 <ListGroup.Item>
-                  <NavLink to="/"> Home</NavLink>
+                  <NavLink to="/travel-app"> Home</NavLink>
                 </ListGroup.Item>
                 <ListGroup.Item>
                   <NavLink to="/about-us">About Us </NavLink>

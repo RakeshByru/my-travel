@@ -10,16 +10,14 @@ import TourDetails from "./Pages/Tours/TourDetails";
 import Booking from "./Pages/Booking/Booking";
 import Destinations from "./Pages/Destinations/Destinations";
 import PhotoGallery from "./Pages/PhotoGallery/PhotoGallery";
- 
-
-
 
 function App() {
   return (
     <>
       <Header />
+
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/travel-app" element={<Home />} />
         <Route path="about-us" element={<About />} />
         <Route path="contact-us" element={<Contact />} />
         <Route path="tours" element={<Tours />} />

@@ -45,7 +45,7 @@ const Header = () => {
         <Navbar expand="lg" className="p-0">
           {/* Logo Section  */}
           <Navbar.Brand>
-            <NavLink to="/"> Weekendplans</NavLink>
+            <NavLink to="/travel-app"> Weekendplans</NavLink>
           </Navbar.Brand>
           {/* End Logo Section  */}
 
@@ -66,7 +66,7 @@ const Header = () => {
 
             <Offcanvas.Body>
               <Nav className="justify-content-end flex-grow-1 pe-3">
-                <NavLink className="nav-link" to="/" onClick={closeMenu}>
+                <NavLink className="nav-link" to="/travel-app" onClick={closeMenu}>
                   Home
                 </NavLink>
                 <NavLink

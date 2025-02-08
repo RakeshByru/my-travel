@@ -1,8 +1,9 @@
 import React from "react";
 import { Carousel } from "react-bootstrap";
-import sliderImg from "../../Assets/images/slider/1.png";
+import sliderImg from "../../Assets/images/slider/01.jpg";
 import sliderImg1 from "../../Assets/images/slider/2.png";
 import sliderImg2 from "../../Assets/images/slider/3.png";
+import sliderImg3 from "../../Assets/images/slider/1.png";
 import "../Banner/banner.css";
 
 const Banner = () => {
@@ -13,7 +14,7 @@ const Banner = () => {
           <Carousel.Item>
             <img
               src={sliderImg}
-              className="d-block w-100 h-100"
+              className="d-block w-100"
               alt="First slide"
             />
             <Carousel.Caption>
@@ -57,6 +58,24 @@ const Banner = () => {
               </div>
             </Carousel.Caption>
           </Carousel.Item>
+
+          <Carousel.Item>
+            <img src={sliderImg3} className="d-block w-100" alt="Thrid slide" />
+            <Carousel.Caption>
+              <div className="slider_des">
+                <h5 className="heading">
+                THE BEST VIEW COMES AFTER  <span>THE HARDEST CLIMB</span>
+                </h5>
+                <p className="sub_text">
+                Traveling it leaves you speechless, then turns you into a storyteller
+                </p>
+              </div>
+            </Carousel.Caption>
+          </Carousel.Item>
+
+
+
+
         </Carousel>
       </section>
     </>

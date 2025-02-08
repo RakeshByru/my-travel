@@ -23,7 +23,7 @@ const Breadcrumbs = (props) => {
           <Row>
             <Breadcrumb>
               <Breadcrumb.Item active>
-                <NavLink to="/">
+                <NavLink to="/travel-app">
                   <i className="bi bi-house-door-fill me-1"></i> Home
                 </NavLink>
               </Breadcrumb.Item>
